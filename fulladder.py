@@ -20,11 +20,12 @@ or_gate_1 = or_gate(and_gate_1 , and_gate_2)
 carry = or_gate_1
 
 result += carry + sum
-
+print("-----------------------------------------------")
 print(f"a is {a}")
 print(f"b is {b}")
 print(f"Carry in is {c_in}")
 print(f"{a} + {b} with a carry in of {c_in} is {result}")
+print("-----------------------------------------------")
 
 
 

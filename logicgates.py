@@ -28,6 +28,7 @@ def logic_gates():
             else:
                 c += "0"
         print(f"Result is {c}")
+
     
     elif gate == "OR" :
         for i in range(len(a)):
